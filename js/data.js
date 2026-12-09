@@ -69,6 +69,52 @@ const PRODUCTS = [
         images: ["bleach/ichigo1.jpg", "bleach/ichigo2.jpg", "bleach/ichigo3.jpg"]
     },
 
+    {
+        id: "aizen",
+        series: "bleach",
+        name: "Aizen Sosuke",
+        description: "Bleach anime figurine of Aizen Sosuke.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["bleach/aizen1.jpg", "bleach/aizen2.jpg", "bleach/aizen3.jpg"]
+    },
+
+    {
+        id: "mugetsu",
+        series: "bleach",
+        name: "Ichigo Kurosaki (Mugetsu)",
+        description: "Bleach anime figurine of Mugetsu.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["bleach/mugetsu1.jpg", "bleach/mugetsu2.jpg", "bleach/mugetsu3.jpg"]
+    },
+
+    {
+        id: "toshiro",
+        series: "bleach",
+        name: "Toshiro Hitsugaya",
+        description: "Bleach anime figurine of Toshiro Hitsugaya.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["bleach/toshiro1.webp", "bleach/toshiro2.webp", "bleach/toshiro3.webp"]
+    },
+
+    {
+        id: "uryu",
+        series: "bleach",
+        name: "Uryu Ishida",
+        description: "Bleach anime figurine of Uryu Ishida.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["bleach/uryu1.webp", "bleach/uryu2.webp", "bleach/uryu3.webp"]
+    },
+
+    {
+        id: "kushiki",
+        series: "bleach",
+        name: "Kushiki",
+        description: "Bleach anime figurine of Kushiki.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["bleach/kushiki1.webp", "bleach/kushiki2.webp", "bleach/kushiki3.webp"]
+    },
+
+
     // ---------- DEMON SLAYER ----------
     {
         id: "tanjiro",
@@ -86,6 +132,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["demon slayer/nezuko1.jpg", "demon slayer/nezuko2.jpg", "demon slayer/nezuko3.jpg"]
     },
+
     {
         id: "kyojuro",
         series: "demon-slayer",
@@ -93,6 +140,33 @@ const PRODUCTS = [
         description: "18 cm PVC statue of Kyojuro Rengoku for desktop display.",
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["demon slayer/kyojuro1.jpg", "demon slayer/kyojuro2.jpg", "demon slayer/kyojuro3.jpg"]
+    },
+
+    {
+        id: "mitsuri",
+        series: "demon-slayer",
+        name: "Mitsuri Kanroji",
+        description: "18 cm PVC statue of Mitsuri Kanroji for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["demon slayer/mitsuri1.webp", "demon slayer/mitsuri2.webp", "demon slayer/mitsuri3.webp"]
+    },
+
+    {
+        id: "azaka",
+        series: "demon-slayer",
+        name: "Azaka",
+        description: "18 cm PVC statue of Azaka for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["demon slayer/azaka1.webp", "demon slayer/azaka2.webp", "demon slayer/azaka3.webp"]
+    },
+
+    {
+        id: "inosuke",
+        series: "demon-slayer",
+        name: "Inosuke Hashibira",
+        description: "18 cm PVC statue of Inosuke Hashibira for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["demon slayer/inosuke1.webp", "demon slayer/inosuke2.webp", "demon slayer/inosuke3.webp"]
     },
 
     // ---------- DRAGON BALL ----------
@@ -112,6 +186,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["dragon ball/vegetto1.jpg", "dragon ball/vegetto2.jpg", "dragon ball/vegetto3.jpg"]
     },
+
     {
         id: "vegeta",
         series: "dragon-ball",
@@ -121,6 +196,33 @@ const PRODUCTS = [
         images: ["dragon ball/vegeta1.jpg", "dragon ball/vegeta2.jpg", "dragon ball/vegeta3.jpg"]
     },
 
+    {
+        id: "shenron",
+        series: "dragon-ball",
+        name: "Shenron",
+        description: "Dragon Ball anime figurine of Shenron.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["dragon ball/shenron1.webp", "dragon ball/shenron2.webp", "dragon ball/shenron3.webp"]
+    },
+
+    {
+        id: "yamcha",
+        series: "dragon-ball",
+        name: "Yamcha",
+        description: "Dragon Ball anime figurine of Yamcha.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["dragon ball/yamcha1.webp", "dragon ball/yamcha2.webp", "dragon ball/yamcha3.webp"]
+    },
+
+    {
+        id: "trunks",
+        series: "dragon-ball",
+        name: "Trunks",
+        description: "Dragon Ball anime figurine of Trunks.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["dragon ball/trunks1.webp", "dragon ball/trunks2.webp", "dragon ball/trunks3.webp"]
+    },
+
     // ---------- HUNTER X HUNTER ----------
     {
         id: "gon",
@@ -128,7 +230,52 @@ const PRODUCTS = [
         name: "Gon Freecss",
         description: "Hunter x Hunter anime figurine of Gon Freecss.",
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
-        images: ["hxh/gon.jpg"]
+        images: ["hxh/gon1.jpg", "hxh/gon2.jpg", "hxh/gon3.jpg"]
+    },
+
+    {
+        id: "hisoka",
+        series: "hunter-x-hunter",
+        name: "Hisoka",
+        description: "Hunter × Hunter Figure Seated Card Hisoka Toy Model Desktop Ornament 15cm",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["hxh/hisoka1.jpg", "hxh/hisoka2.jpg", "hxh/hisoka3.jpg"]
+    },
+
+    {
+        id: "leorio",
+        series: "hunter-x-hunter",
+        name: "Leorio Paradinight",
+        description: "20cm Genuine Bandai Original Package AniVault Hunter X Hunter LEORIO Anime Action Figure Finished Model Toy Collectible In shock",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["hxh/leo1.jpg", "hxh/leo2.jpg", "hxh/leo3.jpg"]
+    },
+
+    {
+        id: "killua",
+        series: "hunter-x-hunter",
+        name: "Killua Zoldyck",
+        description: "20cm Genuine Bandai Original Package AniVault Hunter X Hunter KILLUA Anime Action Figure Finished Model Toy Collectible In shock",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["hxh/killua1.jpg", "hxh/killua2.jpg", "hxh/killua3.jpg"]
+    },
+
+    {
+        id: "kurapika",
+        series: "hunter-x-hunter",
+        name: "Kurapika",
+        description: "18cm Hunter x Hunter AniVault Kurapika Action Figure Model Toy Collectible",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["hxh/kurapika1.png", "hxh/kurapika2.png", "hxh/kurapika3.png"]
+    },
+
+    {
+        id: "chrollo",
+        series: "hunter-x-hunter",
+        name: "Chrollo Lucilfer",
+        description: "18cm Hunter x Hunter AniVault Chrollo Lucilfer Action Figure Model Toy Collectible",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["hxh/chro2.webp", "hxh/chro1.webp", "hxh/chro3.webp"]
     },
 
     // ---------- JUJUTSU KAISEN ----------
@@ -140,6 +287,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["jjk/yuji.jpg"]
     },
+
     {
         id: "gojo",
         series: "jujutsu-kaisen",
@@ -148,6 +296,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["jjk/gojo1.jpg", "jjk/gojo2.jpg", "jjk/gojo3.jpg"]
     },
+
     {
         id: "okkotsu",
         series: "jujutsu-kaisen",
@@ -156,6 +305,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["jjk/okkotsu1.jpg", "jjk/okkotsu2.jpg", "jjk/okkotsu3.jpg"]
     },
+
     {
         id: "sukuna",
         series: "jujutsu-kaisen",
@@ -163,6 +313,24 @@ const PRODUCTS = [
         description: "30 cm PVC statue of Ryomen Sukuna for desktop display.",
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["jjk/sukuna1.jpg", "jjk/sukuna2.jpg", "jjk/sukuna3.jpg"]
+    },
+
+    {
+        id: "kento nanami",
+        series: "jujutsu-kaisen",
+        name: "Kento Nanami",
+        description: "25 cm PVC statue of Kento Nanami for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["jjk/nanami1.webp", "jjk/nanami2.webp", "jjk/nanami3.webp"]
+    },
+
+    {
+        id: "choso",
+        series: "jujutsu-kaisen",
+        name: "Choso",
+        description: "25 cm PVC statue of Choso for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["jjk/choso1.webp", "jjk/choso2.webp", "jjk/choso3.webp"]
     },
 
     // ---------- NARUTO ----------
@@ -182,6 +350,7 @@ const PRODUCTS = [
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["naruto/sasuke1.jpg", "naruto/sasuke2.jpg", "naruto/sasuke3.jpg"]
     },
+
     {
         id: "madara",
         series: "naruto",
@@ -189,6 +358,33 @@ const PRODUCTS = [
         description: "28 cm PVC figure of Madara Uchiha for desktop display.",
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["naruto/madara1.jpg", "naruto/madara2.jpg", "naruto/madara3.jpg"]
+    },
+
+    {
+        id: "gaara",
+        series: "naruto",
+        name: "Gaara",
+        description: "28 cm PVC figure of Gaara for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["naruto/gaara1.webp", "naruto/gaara2.webp", "naruto/gaara3.webp"]
+    },
+
+    {
+        id: "hashirama",
+        series: "naruto",
+        name: "Hashirama Senju",
+        description: "28 cm PVC figure of Hashirama Senju for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["naruto/hashirama1.webp", "naruto/hashirama2.webp", "naruto/hashirama3.webp"]
+    },
+
+    {
+        id: "obito",
+        series: "naruto",
+        name: "Obito Uchiha",
+        description: "28 cm PVC figure of Obito Uchiha for desktop display.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["naruto/obito1.webp", "naruto/obito2.webp", "naruto/obito3.webp"]
     },
 
     // ---------- ONE PIECE ----------
@@ -265,6 +461,33 @@ const PRODUCTS = [
         description: "29 cm Sailor Mars figure from Bandai Tamashii Nations, imported from Japan.",
         price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
         images: ["sailor moon/bandai1.jpg", "sailor moon/bandai2.jpg", "sailor moon/bandai3.jpg"]
+    },
+
+    {
+        id: "neo-queen",
+        series: "sailor-moon",
+        name: "Neo Queen Serenity",
+        description: "29 cm Neo Queen Serenity figure from Bandai Tamashii Nations, imported from Japan.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["sailor moon/neo1.webp", "sailor moon/neo2.webp", "sailor moon/neo3.webp"]
+    },
+
+    {
+        id: "usagi",
+        series: "sailor-moon",
+        name: "Usagi Tsukino",
+        description: "29 cm Usagi Tsukino figure from Bandai Tamashii Nations, imported from Japan.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["sailor moon/usagi1.jpg", "sailor moon/usagi2.webp", "sailor moon/usagi3.webp"]
+    },
+
+    {
+        id: "chibiusa",
+        series: "sailor-moon",
+        name: "Chibiusa Tsukino",
+        description: "29 cm Chibiusa Tsukino figure from Bandai Tamashii Nations, imported from Japan.",
+        price: 1500, oldPrice: 1800, rating: 5.0, reviews: 87,
+        images: ["sailor moon/chibi1.webp", "sailor moon/chibi2.webp", "sailor moon/chibi3.webp"]
     }
 ];
 
