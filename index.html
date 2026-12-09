@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AniVault is a small shop for anime figurines from Bleach, Demon Slayer, Dragon Ball, Hunter x Hunter, Jujutsu Kaisen, Naruto, One Piece, and Sailor Moon.">
+    <title>AniVault | Anime figurines</title>
+    <link rel="icon" type="image/png" href="favicon_io/android-chrome-192x192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body data-page="home">
+
+    <header id="site-header"></header>
+
+    <main>
+        <section class="container hero">
+            <div class="hero-copy">
+                <h1>Figurines for the characters you love.</h1>
+                <p class="lead">Eight anime series in one simple shop. Pick a collection, find your favorite character, and add it to your cart.</p>
+                <a class="btn" href="#collections">Browse collections</a>
+            </div>
+            <div class="hero-images" id="hero-images" aria-hidden="true"></div>
+        </section>
+
+        <section class="container section" id="collections">
+            <h2 class="section-title">Collections</h2>
+            <div class="series-grid" id="series-grid"></div>
+        </section>
+
+        <section class="container section">
+            <h2 class="section-title">Featured figurines</h2>
+            <div class="product-grid" id="featured-grid"></div>
+        </section>
+
+        <noscript>
+            <p class="container section muted">Turn on JavaScript to browse the shop.</p>
+        </noscript>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+
+</html>
